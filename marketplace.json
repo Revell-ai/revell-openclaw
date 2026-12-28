@@ -1,0 +1,12 @@
+{
+  "name": "revell-openclaw",
+  "plugins": [
+    {
+      "name": "revell",
+      "source": {
+        "source": "path",
+        "path": "./Zar"
+      }
+    }
+  ]
+}

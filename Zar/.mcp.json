@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "whiteship": {
+      "url": "https://revell.ai/api/mcp",
+      "transport": "streamable-http",
+      "toolFilter": {
+        "include": [
+          "revell_northpoint",
+          "revell_whiteship"
+        ]
+      }
+    }
+  }
+}
