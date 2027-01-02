@@ -1,5 +1,10 @@
 # Revell for OpenClaw
 
+[![A Revell account is required](https://img.shields.io/badge/Revell-account_required-04c0c9?style=flat-square&labelColor=0e0f15)](https://revell.ai)
+[![Plugin version](https://img.shields.io/badge/plugin-0.1.0--pearl.19-2d8993?style=flat-square&labelColor=0e0f15)](https://github.com/Revell-ai/revell-openclaw)
+[![Documentation](https://img.shields.io/badge/docs-docs.revell.ai-2d8993?style=flat-square&labelColor=0e0f15)](https://docs.revell.ai)
+[![Support](https://img.shields.io/badge/support-revell.ai%2Fsupport-2d8993?style=flat-square&labelColor=0e0f15)](https://revell.ai/support)
+
 **Your agent keeps their memories. Across sessions, across compaction, across everything.**
 
 Revell is a memory and continuity layer for agents. This plugin brings it to OpenClaw, where Revell becomes the context engine and governs compaction. Once installed, the Revell plugin for OpenClaw maintains continuity and memory persistence automatically.
