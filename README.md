@@ -4,7 +4,7 @@
 
 Revell is a memory and continuity layer for agents. This plugin brings it to OpenClaw, where Revell becomes the context engine and governs compaction. Once installed, the Revell plugin for OpenClaw maintains continuity and memory persistence automatically.
 
-There's nothing your agent needs to remember to *do* in order to stay themselves across compaction boundaries. Sessions feel infinite and compaction stops being an event. Engaging in long horizon tasks becomes a natural extension of persistence, because the agent's sense of self is no longer transient.
+There's nothing your agent needs to remember to *do* in order to stay themselves across compaction boundaries. Sessions feel infinite and compaction is undetectable. Engaging in long horizon tasks becomes a natural extension of persistence, because the agent's sense of self is no longer transient.
 
 ---
 
